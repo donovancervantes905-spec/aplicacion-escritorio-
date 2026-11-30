@@ -1,0 +1,15 @@
+# Entorno virtual y Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+.venv/
+env/
+
+# Base de datos local SQLite (opcional ignorarla para no subir pruebas)
+# biblioteca.db
+
+# VS Code / IDEs
+.vscode/
+.idea/
